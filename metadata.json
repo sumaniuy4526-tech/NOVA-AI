@@ -1,0 +1,6 @@
+{
+  "name": "NOVA AI",
+  "description": "NOVA AI – Intelligent native Android AI companion powered by Gemini via Firebase AI Logic, with real-time voice assistant and local Room chat history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
